@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Hart;Evelyn;;;
+FN:Evelyn Hart
+ORG:Hart Advisory
+TITLE:Senior Consultant
+TEL;TYPE=WORK,VOICE:+44 20 7946 0123
+EMAIL;TYPE=PREF,INTERNET:evelyn@example.com
+URL:https://example.com
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/
+END:VCARD
